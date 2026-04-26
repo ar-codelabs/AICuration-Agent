@@ -1,0 +1,467 @@
+[
+  {
+    "art_id": "art-001",
+    "title": "프로방스의 오후",
+    "category": ["풍경", "유화", "클래식한", "봄에 어울리는"],
+    "metadata": {
+      "visual": {
+        "dominant_colors": ["#F4A460", "#87CEEB", "#228B22"],
+        "color_tone": "warm",
+        "brightness": "bright",
+        "contrast": "medium",
+        "composition": "rule_of_thirds"
+      },
+      "classification": {
+        "style": "impressionism",
+        "subject": "landscape",
+        "technique": "oil_painting",
+        "era": "19th_century",
+        "movement": "impressionist"
+      },
+      "mood": {
+        "primary": "peaceful",
+        "secondary": "nostalgic",
+        "energy": "low"
+      },
+      "description": {
+        "short": "프랑스 프로방스의 따뜻한 오후 풍경",
+        "detailed": "황금빛 햇살이 내리쬐는 프로방스의 라벤더 밭과 올리브 나무가 어우러진 목가적인 풍경화. 인상주의 기법으로 빛의 변화를 섬세하게 포착했다.",
+        "tags": ["프로방스", "풍경", "인상주의", "라벤더", "유화", "클래식", "봄", "자연"]
+      }
+    }
+  },
+  {
+    "art_id": "art-002",
+    "title": "도시의 리듬",
+    "category": ["추상적인", "역동적인", "현대적인"],
+    "metadata": {
+      "visual": {
+        "dominant_colors": ["#FF4500", "#1C1C1C", "#FFD700"],
+        "color_tone": "bold",
+        "brightness": "high_contrast",
+        "contrast": "high",
+        "composition": "dynamic_diagonal"
+      },
+      "classification": {
+        "style": "abstract_expressionism",
+        "subject": "urban",
+        "technique": "acrylic",
+        "era": "contemporary",
+        "movement": "neo_expressionism"
+      },
+      "mood": {
+        "primary": "energetic",
+        "secondary": "intense",
+        "energy": "high"
+      },
+      "description": {
+        "short": "도시의 역동적 에너지를 추상으로 표현",
+        "detailed": "현대 도시의 빠른 리듬과 에너지를 강렬한 색채와 역동적인 선으로 표현한 추상 작품. 붉은색과 금색의 대비가 도시의 활력을 상징한다.",
+        "tags": ["추상", "도시", "역동적", "현대미술", "아크릴", "에너지", "강렬함"]
+      }
+    }
+  },
+  {
+    "art_id": "art-003",
+    "title": "가을 호수",
+    "category": ["풍경", "차분한", "자연친화적인"],
+    "metadata": {
+      "visual": {
+        "dominant_colors": ["#8B4513", "#DAA520", "#4682B4"],
+        "color_tone": "warm_muted",
+        "brightness": "medium",
+        "contrast": "low",
+        "composition": "symmetrical_reflection"
+      },
+      "classification": {
+        "style": "realism",
+        "subject": "landscape",
+        "technique": "watercolor",
+        "era": "20th_century",
+        "movement": "naturalism"
+      },
+      "mood": {
+        "primary": "serene",
+        "secondary": "melancholic",
+        "energy": "very_low"
+      },
+      "description": {
+        "short": "가을 단풍이 물든 고요한 호수",
+        "detailed": "붉고 황금빛으로 물든 단풍나무들이 잔잔한 호수에 반영된 가을 풍경. 수채화 특유의 투명한 색감으로 계절의 서정을 담아냈다.",
+        "tags": ["가을", "호수", "단풍", "수채화", "자연", "고요함", "반영", "풍경"]
+      }
+    }
+  },
+  {
+    "art_id": "art-004",
+    "title": "네온 초상",
+    "category": ["팝아트", "인물화", "역동적인"],
+    "metadata": {
+      "visual": {
+        "dominant_colors": ["#FF00FF", "#00FFFF", "#FF1493"],
+        "color_tone": "neon",
+        "brightness": "very_bright",
+        "contrast": "very_high",
+        "composition": "centered_portrait"
+      },
+      "classification": {
+        "style": "pop_art",
+        "subject": "portrait",
+        "technique": "digital",
+        "era": "contemporary",
+        "movement": "neo_pop"
+      },
+      "mood": {
+        "primary": "bold",
+        "secondary": "playful",
+        "energy": "very_high"
+      },
+      "description": {
+        "short": "네온 컬러로 표현한 현대적 인물화",
+        "detailed": "형광 핑크와 사이안의 강렬한 네온 색채로 표현된 현대적 초상화. 팝아트의 대담한 색채 실험과 디지털 아트의 정밀함이 결합된 작품이다.",
+        "tags": ["팝아트", "초상화", "네온", "디지털", "현대적", "역동적", "컬러풀"]
+      }
+    }
+  },
+  {
+    "art_id": "art-005",
+    "title": "겨울 숲",
+    "category": ["풍경", "겨울 분위기의", "사진 예술", "차분한"],
+    "metadata": {
+      "visual": {
+        "dominant_colors": ["#FFFFFF", "#708090", "#2F4F4F"],
+        "color_tone": "cool_monochrome",
+        "brightness": "low",
+        "contrast": "medium",
+        "composition": "leading_lines"
+      },
+      "classification": {
+        "style": "fine_art_photography",
+        "subject": "landscape",
+        "technique": "photography",
+        "era": "contemporary",
+        "movement": "minimalism"
+      },
+      "mood": {
+        "primary": "solitary",
+        "secondary": "peaceful",
+        "energy": "very_low"
+      },
+      "description": {
+        "short": "눈 덮인 겨울 숲의 고독한 아름다움",
+        "detailed": "흰 눈이 소복이 쌓인 자작나무 숲을 포착한 흑백 사진 예술 작품. 나무들이 만들어내는 수직선이 고요하고 명상적인 분위기를 자아낸다.",
+        "tags": ["겨울", "숲", "눈", "사진", "흑백", "고독", "자작나무", "미니멀"]
+      }
+    }
+  },
+  {
+    "art_id": "art-006",
+    "title": "봄의 정원",
+    "category": ["자연친화적인", "봄에 어울리는", "차분한"],
+    "metadata": {
+      "visual": {
+        "dominant_colors": ["#FFB6C1", "#90EE90", "#FFFACD"],
+        "color_tone": "pastel",
+        "brightness": "bright",
+        "contrast": "low",
+        "composition": "organic_flow"
+      },
+      "classification": {
+        "style": "impressionism",
+        "subject": "garden",
+        "technique": "oil_painting",
+        "era": "19th_century",
+        "movement": "impressionist"
+      },
+      "mood": {
+        "primary": "joyful",
+        "secondary": "refreshing",
+        "energy": "medium_low"
+      },
+      "description": {
+        "short": "봄꽃이 만발한 정원의 생동감",
+        "detailed": "분홍 벚꽃과 연두빛 새싹이 어우러진 봄 정원의 싱그러운 풍경. 파스텔 톤의 부드러운 색감이 봄의 따뜻함과 생명력을 전달한다.",
+        "tags": ["봄", "정원", "꽃", "벚꽃", "파스텔", "자연", "생동감", "힐링"]
+      }
+    }
+  },
+  {
+    "art_id": "art-007",
+    "title": "해변의 일몰",
+    "category": ["풍경", "여름을 담은", "여행", "사진 예술"],
+    "metadata": {
+      "visual": {
+        "dominant_colors": ["#FF6347", "#FF8C00", "#4169E1"],
+        "color_tone": "warm_vivid",
+        "brightness": "high",
+        "contrast": "high",
+        "composition": "horizon_line"
+      },
+      "classification": {
+        "style": "fine_art_photography",
+        "subject": "seascape",
+        "technique": "photography",
+        "era": "contemporary",
+        "movement": "landscape_photography"
+      },
+      "mood": {
+        "primary": "romantic",
+        "secondary": "awe_inspiring",
+        "energy": "medium"
+      },
+      "description": {
+        "short": "황금빛 노을이 물드는 해변 일몰",
+        "detailed": "수평선 너머로 지는 태양이 바다를 황금빛과 주홍빛으로 물들이는 장관. 파도의 실루엣과 하늘의 그라데이션이 완벽한 조화를 이루는 사진 작품이다.",
+        "tags": ["해변", "일몰", "바다", "여름", "여행", "사진", "황금빛", "노을"]
+      }
+    }
+  },
+  {
+    "art_id": "art-008",
+    "title": "추상 구성 No.7",
+    "category": ["추상적인", "현대적인", "디지털 아트"],
+    "metadata": {
+      "visual": {
+        "dominant_colors": ["#6A0DAD", "#00CED1", "#FF69B4"],
+        "color_tone": "vibrant_cool",
+        "brightness": "medium",
+        "contrast": "high",
+        "composition": "geometric_abstract"
+      },
+      "classification": {
+        "style": "geometric_abstraction",
+        "subject": "abstract",
+        "technique": "digital",
+        "era": "contemporary",
+        "movement": "digital_art"
+      },
+      "mood": {
+        "primary": "mysterious",
+        "secondary": "intellectual",
+        "energy": "medium_high"
+      },
+      "description": {
+        "short": "기하학적 형태의 현대 디지털 추상화",
+        "detailed": "보라색과 청록색의 기하학적 형태들이 복잡하게 얽힌 디지털 추상 작품. 수학적 질서와 예술적 자유가 공존하는 현대 디지털 아트의 정수를 보여준다.",
+        "tags": ["추상", "기하학", "디지털", "현대미술", "보라색", "청록색", "지적"]
+      }
+    }
+  },
+  {
+    "art_id": "art-009",
+    "title": "가족의 시간",
+    "category": ["가족", "차분한", "사랑을 다룬"],
+    "metadata": {
+      "visual": {
+        "dominant_colors": ["#FFF8DC", "#DEB887", "#8FBC8F"],
+        "color_tone": "warm_soft",
+        "brightness": "medium_high",
+        "contrast": "low",
+        "composition": "group_portrait"
+      },
+      "classification": {
+        "style": "realism",
+        "subject": "family_scene",
+        "technique": "oil_painting",
+        "era": "contemporary",
+        "movement": "figurative_art"
+      },
+      "mood": {
+        "primary": "warm",
+        "secondary": "loving",
+        "energy": "low"
+      },
+      "description": {
+        "short": "따뜻한 가족의 일상을 담은 그림",
+        "detailed": "햇살이 드는 거실에서 함께 시간을 보내는 가족의 모습을 따뜻한 색감으로 담아낸 작품. 일상의 소중함과 가족 간의 사랑을 잔잔하게 표현했다.",
+        "tags": ["가족", "일상", "따뜻함", "사랑", "유화", "힐링", "행복", "차분함"]
+      }
+    }
+  },
+  {
+    "art_id": "art-010",
+    "title": "열대 우림",
+    "category": ["자연친화적인", "내셔널 지오그래픽", "역동적인"],
+    "metadata": {
+      "visual": {
+        "dominant_colors": ["#006400", "#228B22", "#ADFF2F"],
+        "color_tone": "vivid_green",
+        "brightness": "medium",
+        "contrast": "high",
+        "composition": "immersive_depth"
+      },
+      "classification": {
+        "style": "nature_photography",
+        "subject": "wildlife",
+        "technique": "photography",
+        "era": "contemporary",
+        "movement": "documentary_photography"
+      },
+      "mood": {
+        "primary": "adventurous",
+        "secondary": "awe_inspiring",
+        "energy": "high"
+      },
+      "description": {
+        "short": "생명력 넘치는 열대 우림의 장관",
+        "detailed": "아마존 열대 우림의 울창한 녹색 캐노피와 다양한 생명체들을 포착한 다큐멘터리 사진. 자연의 경이로움과 생태계의 복잡성을 생생하게 전달한다.",
+        "tags": ["열대우림", "자연", "다큐멘터리", "사진", "아마존", "생태계", "모험", "녹색"]
+      }
+    }
+  },
+  {
+    "art_id": "art-011",
+    "title": "파리의 거리",
+    "category": ["여행", "사진 예술", "클래식한"],
+    "metadata": {
+      "visual": {
+        "dominant_colors": ["#C0C0C0", "#808080", "#F5F5DC"],
+        "color_tone": "cool_neutral",
+        "brightness": "medium",
+        "contrast": "medium",
+        "composition": "street_perspective"
+      },
+      "classification": {
+        "style": "street_photography",
+        "subject": "cityscape",
+        "technique": "photography",
+        "era": "contemporary",
+        "movement": "documentary_photography"
+      },
+      "mood": {
+        "primary": "nostalgic",
+        "secondary": "romantic",
+        "energy": "medium_low"
+      },
+      "description": {
+        "short": "파리 골목의 낭만적인 일상 풍경",
+        "detailed": "비 내린 후 젖은 파리 골목길에 반사되는 가로등 불빛과 지나가는 사람들의 실루엣을 담은 스트리트 포토그래피. 파리 특유의 낭만과 클래식한 분위기가 물씬 풍긴다.",
+        "tags": ["파리", "거리", "여행", "사진", "낭만", "클래식", "유럽", "스트리트"]
+      }
+    }
+  },
+  {
+    "art_id": "art-012",
+    "title": "아이의 꿈",
+    "category": ["아이들을 위한", "디지털 아트", "봄에 어울리는"],
+    "metadata": {
+      "visual": {
+        "dominant_colors": ["#FFD700", "#87CEEB", "#FF69B4"],
+        "color_tone": "bright_cheerful",
+        "brightness": "very_bright",
+        "contrast": "medium",
+        "composition": "whimsical_free"
+      },
+      "classification": {
+        "style": "illustration",
+        "subject": "fantasy",
+        "technique": "digital",
+        "era": "contemporary",
+        "movement": "digital_illustration"
+      },
+      "mood": {
+        "primary": "playful",
+        "secondary": "dreamy",
+        "energy": "medium_high"
+      },
+      "description": {
+        "short": "아이의 상상력이 펼쳐지는 동화 세계",
+        "detailed": "구름 위를 나는 아이와 알록달록한 상상 속 동물들이 함께하는 판타지 디지털 일러스트. 밝고 생동감 넘치는 색채로 어린이의 순수한 꿈과 상상력을 표현했다.",
+        "tags": ["아이", "꿈", "판타지", "디지털", "일러스트", "동화", "상상력", "밝음"]
+      }
+    }
+  },
+  {
+    "art_id": "art-013",
+    "title": "모네의 정원에서",
+    "category": ["유화", "클래식한", "풍경", "봄에 어울리는"],
+    "metadata": {
+      "visual": {
+        "dominant_colors": ["#7B68EE", "#90EE90", "#FFB6C1"],
+        "color_tone": "impressionist_soft",
+        "brightness": "medium_high",
+        "contrast": "low",
+        "composition": "impressionist_blur"
+      },
+      "classification": {
+        "style": "impressionism",
+        "subject": "garden",
+        "technique": "oil_painting",
+        "era": "19th_century",
+        "movement": "impressionist"
+      },
+      "mood": {
+        "primary": "dreamy",
+        "secondary": "peaceful",
+        "energy": "very_low"
+      },
+      "description": {
+        "short": "모네 스타일의 수련 정원 인상주의 작품",
+        "detailed": "지베르니 수련 연못을 연상시키는 인상주의 정원화. 빛의 반영과 꽃들의 색채가 부드럽게 어우러져 몽환적이고 평화로운 분위기를 자아내는 클래식 유화 작품이다.",
+        "tags": ["모네", "인상주의", "정원", "수련", "유화", "클래식", "봄", "몽환적"]
+      }
+    }
+  },
+  {
+    "art_id": "art-014",
+    "title": "도쿄 야경",
+    "category": ["여행", "사진 예술", "현대적인", "역동적인"],
+    "metadata": {
+      "visual": {
+        "dominant_colors": ["#191970", "#FF4500", "#00BFFF"],
+        "color_tone": "neon_night",
+        "brightness": "medium",
+        "contrast": "very_high",
+        "composition": "urban_panorama"
+      },
+      "classification": {
+        "style": "urban_photography",
+        "subject": "cityscape",
+        "technique": "photography",
+        "era": "contemporary",
+        "movement": "urban_photography"
+      },
+      "mood": {
+        "primary": "exciting",
+        "secondary": "awe_inspiring",
+        "energy": "very_high"
+      },
+      "description": {
+        "short": "화려한 네온사인으로 빛나는 도쿄 야경",
+        "detailed": "시부야 교차로와 신주쿠의 화려한 네온사인이 밤하늘을 수놓는 도쿄 야경 사진. 현대 도시의 역동성과 일본 특유의 도시 문화가 생생하게 담겨있다.",
+        "tags": ["도쿄", "야경", "네온", "도시", "여행", "사진", "현대적", "역동적"]
+      }
+    }
+  },
+  {
+    "art_id": "art-015",
+    "title": "고요한 아침",
+    "category": ["차분한", "풍경", "자연친화적인"],
+    "metadata": {
+      "visual": {
+        "dominant_colors": ["#E6E6FA", "#B0C4DE", "#F0F8FF"],
+        "color_tone": "cool_soft",
+        "brightness": "soft",
+        "contrast": "very_low",
+        "composition": "minimalist_horizon"
+      },
+      "classification": {
+        "style": "minimalism",
+        "subject": "landscape",
+        "technique": "photography",
+        "era": "contemporary",
+        "movement": "minimalist_photography"
+      },
+      "mood": {
+        "primary": "meditative",
+        "secondary": "serene",
+        "energy": "very_low"
+      },
+      "description": {
+        "short": "새벽 안개 속 고요한 자연의 아침",
+        "detailed": "이른 새벽 안개가 자욱한 들판 위로 부드러운 빛이 스며드는 미니멀한 풍경 사진. 극도로 절제된 구도와 차분한 색조가 명상적인 고요함을 전달한다.",
+        "tags": ["아침", "안개", "고요함", "미니멀", "사진", "자연", "명상", "차분함"]
+      }
+    }
+  }
+]

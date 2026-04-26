@@ -1,0 +1,70 @@
+{
+  "users": [
+    {
+      "user_id": "user-A",
+      "profile": "클래식 풍경 선호",
+      "expected_preference": "클래식한 풍경화, 자연친화적 작품 선호. 추상/팝아트 비선호",
+      "viewing_logs": [
+        {"art_id": "art-001", "title": "프로방스의 오후", "categories": ["풍경", "유화", "클래식한", "봄에 어울리는"], "duration": 245, "wallpaper_set": true, "favorited": false},
+        {"art_id": "art-003", "title": "가을 호수", "categories": ["풍경", "차분한", "자연친화적인"], "duration": 180, "wallpaper_set": false, "favorited": false},
+        {"art_id": "art-005", "title": "겨울 숲", "categories": ["풍경", "겨울 분위기의", "사진 예술", "차분한"], "duration": 210, "wallpaper_set": false, "favorited": false},
+        {"art_id": "art-013", "title": "모네의 정원에서", "categories": ["유화", "클래식한", "풍경", "봄에 어울리는"], "duration": 290, "wallpaper_set": true, "favorited": false},
+        {"art_id": "art-015", "title": "고요한 아침", "categories": ["차분한", "풍경", "자연친화적인"], "duration": 155, "wallpaper_set": false, "favorited": false},
+        {"art_id": "art-002", "title": "도시의 리듬", "categories": ["추상적인", "역동적인", "현대적인"], "duration": 8, "wallpaper_set": false, "favorited": false},
+        {"art_id": "art-004", "title": "네온 초상", "categories": ["팝아트", "인물화", "역동적인"], "duration": 6, "wallpaper_set": false, "favorited": false},
+        {"art_id": "art-008", "title": "추상 구성 No.7", "categories": ["추상적인", "현대적인", "디지털 아트"], "duration": 10, "wallpaper_set": false, "favorited": false}
+      ]
+    },
+    {
+      "user_id": "user-B",
+      "profile": "현대적/역동적 선호",
+      "expected_preference": "현대적이고 역동적인 작품 선호. 차분한 풍경 비선호",
+      "viewing_logs": [
+        {"art_id": "art-002", "title": "도시의 리듬", "categories": ["추상적인", "역동적인", "현대적인"], "duration": 260, "wallpaper_set": false, "favorited": false},
+        {"art_id": "art-004", "title": "네온 초상", "categories": ["팝아트", "인물화", "역동적인"], "duration": 300, "wallpaper_set": false, "favorited": true},
+        {"art_id": "art-008", "title": "추상 구성 No.7", "categories": ["추상적인", "현대적인", "디지털 아트"], "duration": 220, "wallpaper_set": false, "favorited": false},
+        {"art_id": "art-014", "title": "도쿄 야경", "categories": ["여행", "사진 예술", "현대적인", "역동적인"], "duration": 280, "wallpaper_set": false, "favorited": true},
+        {"art_id": "art-010", "title": "열대 우림", "categories": ["자연친화적인", "내셔널 지오그래픽", "역동적인"], "duration": 150, "wallpaper_set": false, "favorited": false},
+        {"art_id": "art-003", "title": "가을 호수", "categories": ["풍경", "차분한", "자연친화적인"], "duration": 7, "wallpaper_set": false, "favorited": false},
+        {"art_id": "art-005", "title": "겨울 숲", "categories": ["풍경", "겨울 분위기의", "사진 예술", "차분한"], "duration": 9, "wallpaper_set": false, "favorited": false},
+        {"art_id": "art-006", "title": "봄의 정원", "categories": ["자연친화적인", "봄에 어울리는", "차분한"], "duration": 5, "wallpaper_set": false, "favorited": false}
+      ]
+    },
+    {
+      "user_id": "user-C",
+      "profile": "여행/사진 선호",
+      "expected_preference": "여행, 사진 예술, 자연 다큐 선호",
+      "viewing_logs": [
+        {"art_id": "art-007", "title": "해변의 일몰", "categories": ["풍경", "여름을 담은", "여행", "사진 예술"], "duration": 270, "wallpaper_set": true, "favorited": false},
+        {"art_id": "art-011", "title": "파리의 거리", "categories": ["여행", "사진 예술", "클래식한"], "duration": 230, "wallpaper_set": false, "favorited": false},
+        {"art_id": "art-014", "title": "도쿄 야경", "categories": ["여행", "사진 예술", "현대적인", "역동적인"], "duration": 195, "wallpaper_set": false, "favorited": false},
+        {"art_id": "art-010", "title": "열대 우림", "categories": ["자연친화적인", "내셔널 지오그래픽", "역동적인"], "duration": 250, "wallpaper_set": false, "favorited": false},
+        {"art_id": "art-005", "title": "겨울 숲", "categories": ["풍경", "겨울 분위기의", "사진 예술", "차분한"], "duration": 140, "wallpaper_set": false, "favorited": false},
+        {"art_id": "art-008", "title": "추상 구성 No.7", "categories": ["추상적인", "현대적인", "디지털 아트"], "duration": 12, "wallpaper_set": false, "favorited": false},
+        {"art_id": "art-009", "title": "가족의 시간", "categories": ["가족", "차분한", "사랑을 다룬"], "duration": 8, "wallpaper_set": false, "favorited": false},
+        {"art_id": "art-012", "title": "아이의 꿈", "categories": ["아이들을 위한", "디지털 아트", "봄에 어울리는"], "duration": 6, "wallpaper_set": false, "favorited": false}
+      ]
+    },
+    {
+      "user_id": "user-D",
+      "profile": "가족/힐링 선호",
+      "expected_preference": "가족, 아이들을 위한, 차분한 작품 선호",
+      "viewing_logs": [
+        {"art_id": "art-006", "title": "봄의 정원", "categories": ["자연친화적인", "봄에 어울리는", "차분한"], "duration": 200, "wallpaper_set": false, "favorited": false},
+        {"art_id": "art-009", "title": "가족의 시간", "categories": ["가족", "차분한", "사랑을 다룬"], "duration": 285, "wallpaper_set": false, "favorited": true},
+        {"art_id": "art-012", "title": "아이의 꿈", "categories": ["아이들을 위한", "디지털 아트", "봄에 어울리는"], "duration": 240, "wallpaper_set": false, "favorited": true},
+        {"art_id": "art-015", "title": "고요한 아침", "categories": ["차분한", "풍경", "자연친화적인"], "duration": 175, "wallpaper_set": false, "favorited": false},
+        {"art_id": "art-003", "title": "가을 호수", "categories": ["풍경", "차분한", "자연친화적인"], "duration": 130, "wallpaper_set": false, "favorited": false},
+        {"art_id": "art-002", "title": "도시의 리듬", "categories": ["추상적인", "역동적인", "현대적인"], "duration": 7, "wallpaper_set": false, "favorited": false},
+        {"art_id": "art-004", "title": "네온 초상", "categories": ["팝아트", "인물화", "역동적인"], "duration": 5, "wallpaper_set": false, "favorited": false},
+        {"art_id": "art-014", "title": "도쿄 야경", "categories": ["여행", "사진 예술", "현대적인", "역동적인"], "duration": 9, "wallpaper_set": false, "favorited": false}
+      ]
+    },
+    {
+      "user_id": "user-E",
+      "profile": "신규 사용자 (cold start)",
+      "expected_preference": "시청 기록 없음 - 인기 작품 추천",
+      "viewing_logs": []
+    }
+  ]
+}
