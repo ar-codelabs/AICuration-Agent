@@ -224,11 +224,6 @@ art-curation-ai/
 │   └── app.js                      # UI 로직
 ├── infrastructure/
 │   └── stack.py                    # CDK 스택
-├── presentation/                   # 발표 자료
-│   ├── slides.md
-│   ├── architecture.mmd
-│   └── *.md (스크립트)
-├── .gitignore
 ├── requirements.txt
 └── README.md
 ```
